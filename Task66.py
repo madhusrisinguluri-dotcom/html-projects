@@ -1,0 +1,5 @@
+a=int(input("enter a value:"))
+b=int(input("enter b value:"))
+c=int(input("enter c value"))
+nums = sorted([a,b,c])
+print("Second largest:", nums[1])
